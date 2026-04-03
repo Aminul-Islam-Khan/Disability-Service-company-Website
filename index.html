@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Compassionate disability support services providing personalized care, community participation, and daily living assistance. Serving individuals and families with dignity and respect.">
+    <meta name="keywords" content="disability support, care services, NDIS, community participation, daily living assistance, respite care">
+    <title>BrightPath Support | Disability Support Services</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            200: '#bfdbfe',
+                            300: '#93c5fd',
+                            400: '#60a5fa',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                        },
+                        warm: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                        },
+                        neutral: {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Newsreader', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Accessibility: Skip Link */
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1d4ed8;
+            color: white;
+            padding: 1rem 2rem;
+            z-index: 9999;
+            border-radius: 0 0 0.5rem 0.5rem;
+            transition: top 0.3s;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+        
+        /* Focus Styles for Accessibility */
+        *:focus {
+            outline: 3px solid #3b82f6;
+            outline-offset: 2px;
+        }
+        
+        *:focus:not(:focus-visible) {
+            outline: none;
+        }
+        
+        *:focus-visible {
+            outline: 3px solid #3b82f6;
+            outline-offset: 2px;
+        }
+        
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+        
+        .animation-delay-200 { animation-delay: 0.2s; }
+        .animation-delay-400 { animation-delay: 0.4s; }
+        .animation-delay-600 { animation-delay: 0.6s; }
+
+        /* Hero Background Implementation */
+        .hero-bg {
+            background-image: url('https://disabilitysupportservices.au/wp-content/smush-webp/2024/04/Services-Hero-1500x430.jpeg.webp');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        /* Print Styles */
+        @media print {
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-neutral-50 text-neutral-800 font-sans antialiased">
+    
+    <!-- Skip Link for Screen Readers -->
+    <a href="#main-content" class="skip-link font-semibold">
+        Skip to main content
+    </a>
+    
+    <!-- Announcement Bar -->
+    <div class="bg-primary-700 text-white text-center py-3 px-4" role="banner">
+        <p class="text-sm md:text-base">
+            <strong>New:</strong> We now offer weekend support services. 
+            <a href="#contact" class="underline hover:text-warm-300 focus:text-warm-300 transition-colors">
+                Contact us to learn more
+            </a>
+        </p>
+    </div>
+    
+    <!-- Navigation -->
+    <header class="bg-white border-b border-neutral-200 sticky top-0 z-50" role="banner">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-3 group" aria-label="BrightPath Support - Home">
+                    <div class="w-12 h-12 bg-primary-600 rounded-xl flex items-center justify-center group-hover:bg-primary-700 transition-colors">
+                        <svg class="w-7 h-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-xl font-semibold text-neutral-900">BrightPath</span>
+                        <span class="block text-sm text-neutral-500">Support Services</span>
+                    </div>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-neutral-600 hover:text-primary-600 font-medium transition-colors">Home</a>
+                    <a href="#services" class="text-neutral-600 hover:text-primary-600 font-medium transition-colors">Services</a>
+                    <a href="#about" class="text-neutral-600 hover:text-primary-600 font-medium transition-colors">About</a>
+                    <a href="#contact" class="text-neutral-600 hover:text-primary-600 font-medium transition-colors">Contact</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="tel:18005551234" class="flex items-center gap-2 text-neutral-600 hover:text-primary-600 transition-colors">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                        </svg>
+                        <span class="font-medium">1800 555 1234</span>
+                    </a>
+                    <a href="#contact" class="bg-primary-600 hover:bg-primary-700 text-white font-semibold px-6 py-3 rounded-xl transition-all hover:shadow-lg hover:shadow-primary-600/25">
+                        Get Started
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button 
+                    type="button" 
+                    class="md:hidden p-2 rounded-lg hover:bg-neutral-100 transition-colors"
+                    aria-expanded="false"
+                    aria-controls="mobile-menu"
+                    aria-label="Toggle navigation menu"
+                    id="mobile-menu-button"
+                >
+                    <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden" id="mobile-menu">
+                <div class="py-4 space-y-2 border-t border-neutral-200">
+                    <a href="#home" class="block px-4 py-3 rounded-lg hover:bg-neutral-100 font-medium transition-colors">Home</a>
+                    <a href="#services" class="block px-4 py-3 rounded-lg hover:bg-neutral-100 font-medium transition-colors">Services</a>
+                    <a href="#about" class="block px-4 py-3 rounded-lg hover:bg-neutral-100 font-medium transition-colors">About</a>
+                    <a href="#contact" class="block px-4 py-3 rounded-lg hover:bg-neutral-100 font-medium transition-colors">Contact</a>
+                    <div class="pt-4 border-t border-neutral-200">
+                        <a href="tel:18005551234" class="flex items-center gap-2 px-4 py-2 text-primary-600 font-medium">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                            </svg>
+                            1800 555 1234
+                        </a>
+                        <a href="#contact" class="block mx-4 mt-2 text-center bg-primary-600 hover:bg-primary-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- ============================================ -->
+        <!-- HOME SECTION (UPDATED HERO) -->
+        <!-- ============================================ -->
+        <section id="home" class="hero-bg py-24 md:py-32 lg:py-40" aria-labelledby="home-heading">
+            
+            <!-- Dark Overlay for Readability -->
+            <div class="absolute inset-0 bg-gradient-to-r from-neutral-900/90 via-neutral-900/70 to-neutral-900/50" aria-hidden="true"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl">
+                    
+                    <!-- Hero Content -->
+                    <div class="text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 bg-primary-500/20 backdrop-blur-sm border border-primary-400/30 text-primary-200 px-4 py-2 rounded-full text-sm font-medium mb-6 animate-fade-in">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                            </svg>
+                            NDIS Registered Provider
+                        </div>
+                        
+                        <h1 id="home-heading" class="text-4xl md:text-5xl lg:text-6xl font-semibold text-white leading-tight mb-6 animate-fade-in-up animation-delay-200">
+                            Support that empowers 
+                            <span class="text-primary-400">your journey</span>
+                        </h1>
+                        
+                        <p class="text-lg md:text-xl text-neutral-200 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-in-up animation-delay-400">
+                            We provide compassionate, person-centered disability support services designed around your unique needs, goals, and aspirations. Your independence is our priority.
+                        </p>
+                        
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-in-up animation-delay-600">
+                            <a href="#services" class="inline-flex items-center justify-center gap-2 bg-primary-600 hover:bg-primary-500 text-white font-semibold px-8 py-4 rounded-xl transition-all hover:shadow-lg hover:shadow-primary-500/25 hover:-translate-y-0.5">
+                                Explore Our Services
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </a>
+                            <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white font-semibold px-8 py-4 rounded-xl border border-white/30 transition-all hover:shadow-lg hover:-translate-y-0.5">
+                                Schedule a Consultation
+                            </a>
+                        </div>
+                        
+                        <!-- Trust Indicators -->
+                        <div class="mt-12 pt-8 border-t border-white/20 animate-fade-in animation-delay-600">
+                            <p class="text-sm text-neutral-300 mb-4">Trusted by families across the region</p>
+                            <div class="flex items-center gap-6 justify-center lg:justify-start">
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">500+</div>
+                                    <div class="text-sm text-neutral-300">Clients Served</div>
+                                </div>
+                                <div class="w-px h-12 bg-white/20" aria-hidden="true"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">15+</div>
+                                    <div class="text-sm text-neutral-300">Years Experience</div>
+                                </div>
+                                <div class="w-px h-12 bg-white/20" aria-hidden="true"></div>
+                                <div class="text-center">
+                                    <div class="text-2xl font-bold text-white">98%</div>
+                                    <div class="text-sm text-neutral-300">Satisfaction Rate</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================ -->
+        <!-- SERVICES SECTION -->
+        <!-- ============================================ -->
+        <section id="services" class="py-20 md:py-28 bg-white" aria-labelledby="services-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Our Services</span>
+                    <h2 id="services-heading" class="text-3xl md:text-4xl lg:text-5xl font-semibold text-neutral-900 mb-6">
+                        Comprehensive support tailored to you
+                    </h2>
+                    <p class="text-lg text-neutral-600 leading-relaxed">
+                        We offer a full range of disability support services designed to enhance your independence, wellbeing, and quality of life. Every service is personalized to meet your unique needs and preferences.
+                    </p>
+                </div>
+                
+                <!-- Services Grid -->
+                <div class="space-y-20">
+                    
+                    <!-- Service 1: Personal Care -->
+                    <article class="grid lg:grid-cols-2 gap-12 items-center" aria-labelledby="service-personal-care">
+                        <div class="order-2 lg:order-1">
+                            <div class="inline-flex items-center gap-2 bg-primary-100 text-primary-700 px-3 py-1 rounded-full text-sm font-medium mb-4">
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                </svg>
+                                Core Support
+                            </div>
+                            
+                            <h3 id="service-personal-care" class="text-2xl md:text-3xl font-semibold text-neutral-900 mb-4">
+                                Personal Care & Daily Living
+                            </h3>
+                            
+                            <p class="text-neutral-600 leading-relaxed mb-6">
+                                Our trained support workers provide dignified, respectful assistance with daily personal care activities. We understand that personal care is just that—personal. That's why we match you with caregivers who respect your routines, preferences, and privacy.
+                            </p>
+                            
+                            <div class="space-y-4 mb-8">
+                                <h4 class="font-semibold text-neutral-800">What's Included:</h4>
+                                <ul class="space-y-3" role="list">
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Assistance with bathing, showering, and personal hygiene</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Support with dressing and grooming routines</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Help with mobility and transfers around the home</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Medication reminders and health monitoring</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Meal preparation and feeding assistance if needed</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <a href="#contact" class="inline-flex items-center gap-2 text-primary-600 hover:text-primary-700 font-semibold transition-colors">
+                                Learn more about Personal Care
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </a>
+                        </div>
+                        
+                        <div class="order-1 lg:order-2">
+                            <figure class="mb-6">
+                                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                                    <img 
+                                        src="https://auspirecare.com.au/wp-content/uploads/2022/08/personal-care-services.jpg" 
+                                        alt="Support worker helping a person with mobility support in a home setting" 
+                                        class="w-full h-auto object-cover"
+                                        loading="lazy"
+                                    >
+                                </div>
+                                <figcaption class="mt-3 text-sm text-neutral-500 text-center">
+                                    Our caregivers provide respectful, dignified support tailored to individual preferences.
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 2: Community Participation -->
+                    <article class="grid lg:grid-cols-2 gap-12 items-center bg-neutral-50 -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8 py-12 rounded-3xl" aria-labelledby="service-community">
+                        <div>
+                            <figure class="mb-6">
+                                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                                    <img 
+                                        src="https://adcs.au/wp-content/uploads/2023/12/community.webp" 
+                                        alt="Group of diverse people participating in a community gardening activity together" 
+                                        class="w-full h-auto object-cover"
+                                        loading="lazy"
+                                    >
+                                </div>
+                                <figcaption class="mt-3 text-sm text-neutral-500 text-center">
+                                    Community activities help build confidence, skills, and lasting friendships.
+                                </figcaption>
+                            </figure>
+                        </div>
+                        
+                        <div>
+                            <div class="inline-flex items-center gap-2 bg-warm-100 text-warm-700 px-3 py-1 rounded-full text-sm font-medium mb-4">
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                Social & Community
+                            </div>
+                            
+                            <h3 id="service-community" class="text-2xl md:text-3xl font-semibold text-neutral-900 mb-4">
+                                Community Participation
+                            </h3>
+                            
+                            <p class="text-neutral-600 leading-relaxed mb-6">
+                                We believe everyone deserves the opportunity to participate fully in their community. Our support workers help you access social activities, pursue hobbies, attend events, and build meaningful connections with others.
+                            </p>
+                            
+                            <div class="space-y-4 mb-8">
+                                <h4 class="font-semibold text-neutral-800">How We Support You:</h4>
+                                <ul class="space-y-3" role="list">
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Transportation to and from community activities and appointments</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Support at social events, classes, and recreational activities</span>
+                                    </li>
+                                    <li class="flex items-start gap-3">
+                                        <svg class="w-6 h-6 text-primary-600 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                        </svg>
+                                        <span class="text-neutral-600">Assistance building social skills and confidence</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <a href="#contact" class="inline-flex items-center gap-2 text-primary-600 hover:text-primary-700 font-semibold transition-colors">
+                                Explore Community Participation
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Service 3: Respite Care -->
+                    <article class="grid lg:grid-cols-2 gap-12 items-center" aria-labelledby="service-respite">
+                        <div class="order-2 lg:order-1">
+                            <div class="inline-flex items-center gap-2 bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium mb-4">
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                </svg>
+                                Family Support
+                            </div>
+                            
+                            <h3 id="service-respite" class="text-2xl md:text-3xl font-semibold text-neutral-900 mb-4">
+                                Respite Care
+                            </h3>
+                            
+                            <p class="text-neutral-600 leading-relaxed mb-6">
+                                We understand that family caregivers need time to recharge. Our respite care services provide reliable, compassionate support for your loved one while you take a well-deserved break—whether for a few hours, overnight, or several days.
+                            </p>
+                            
+                            <a href="#contact" class="inline-flex items-center gap-2 text-primary-600 hover:text-primary-700 font-semibold transition-colors">
+                                Learn About Respite Care
+                                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                </svg>
+                            </a>
+                        </div>
+                        
+                        <div class="order-1 lg:order-2">
+                            <figure class="mb-6">
+                                <div class="relative rounded-2xl overflow-hidden shadow-lg">
+                                    <img 
+                                        src="https://westsidecare.com.au/wp-content/uploads/2022/01/Disability-Support-Worker-West-Side-Care-1024x576.webp" 
+                                        alt="Senior person smiling and relaxing in a comfortable armchair at home" 
+                                        class="w-full h-auto object-cover"
+                                        loading="lazy"
+                                    >
+                                </div>
+                                <figcaption class="mt-3 text-sm text-neutral-500 text-center">
+                                    Respite care provides meaningful activities while giving family caregivers a break.
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </article>
+                    
+                </div>
+                
+                <!-- Services CTA -->
+                <div class="mt-20 text-center">
+                    <div class="bg-gradient-to-br from-primary-600 to-primary-700 rounded-3xl p-8 md:p-12 text-white">
+                        <h3 class="text-2xl md:text-3xl font-semibold mb-4">Not sure which service is right for you?</h3>
+                        <p class="text-primary-100 max-w-2xl mx-auto mb-8 text-lg">
+                            Our friendly team can help you understand your options and create a personalized support plan.
+                        </p>
+                        <a href="#contact" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-neutral-100 text-primary-700 font-semibold px-8 py-4 rounded-xl transition-all hover:shadow-lg hover:-translate-y-0.5">
+                            Book a Free Consultation
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================ -->
+        <!-- ABOUT SECTION -->
+        <!-- ============================================ -->
+        <section id="about" class="py-20 md:py-28 bg-neutral-50" aria-labelledby="about-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-20">
+                    
+                    <div class="relative">
+                        <div class="rounded-2xl overflow-hidden shadow-xl">
+                            <img 
+                                src="https://www.urban.org/sites/default/files/2023-02/dah-party04_crop.jpg" 
+                                alt="BrightPath Support team members collaborating in a bright office space" 
+                                class="w-full h-auto object-cover"
+                                loading="lazy"
+                            >
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">About Us</span>
+                        <h2 id="about-heading" class="text-3xl md:text-4xl font-semibold text-neutral-900 mb-6">
+                            Dedicated to your independence
+                        </h2>
+                        
+                        <p class="text-lg text-neutral-600 leading-relaxed mb-6">
+                            For over 15 years, BrightPath Support has been helping individuals with disability live life on their own terms. We believe everyone deserves respect, choice, and the opportunity to reach their full potential.
+                        </p>
+                        
+                        <p class="text-neutral-600 leading-relaxed mb-6">
+                            Today, we've grown to over 150 dedicated professionals, but our core values remain unchanged. We take the time to understand each person's unique story, preferences, and goals.
+                        </p>
+                        
+                        <div class="flex flex-wrap gap-4">
+                            <div class="flex items-center gap-2 bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-medium">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                NDIS Registered
+                            </div>
+                            <div class="flex items-center gap-2 bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-medium">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                ISO Certified
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ============================================ -->
+        <!-- CONTACT SECTION -->
+        <!-- ============================================ -->
+        <section id="contact" class="py-20 md:py-28 bg-white" aria-labelledby="contact-heading">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="grid lg:grid-cols-2 gap-12 lg:gap-20">
+                    
+                    <!-- Contact Info -->
+                    <div>
+                        <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Contact Us</span>
+                        <h2 id="contact-heading" class="text-3xl md:text-4xl lg:text-5xl font-semibold text-neutral-900 mb-6">
+                            Let's start a conversation
+                        </h2>
+                        <p class="text-lg text-neutral-600 leading-relaxed mb-8">
+                            Ready to learn more about how we can support you or your loved one? We're here to answer your questions and help you take the next step.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900">Phone</h3>
+                                    <a href="tel:18005551234" class="text-primary-600 hover:text-primary-700 text-lg">1800 555 1234</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <svg class="w-6 h-6 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-neutral-900">Email</h3>
+                                    <a href="mailto:hello@brightpathsupport.com.au" class="text-primary-600 hover:text-primary-700">hello@brightpathsupport.com.au</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="bg-neutral-50 rounded-2xl p-6 md:p-8 lg:p-10">
+                        <h3 class="text-xl font-semibold text-neutral-900 mb-6">Send us a message</h3>
+                        
+                        <form action="#" method="POST" class="space-y-6" id="contact-form">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="first-name" class="block text-sm font-medium text-neutral-700 mb-2">First Name *</label>
+                                    <input type="text" id="first-name" name="first-name" required class="w-full px-4 py-3 rounded-xl border border-neutral-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="last-name" class="block text-sm font-medium text-neutral-700 mb-2">Last Name *</label>
+                                    <input type="text" id="last-name" name="last-name" required class="w-full px-4 py-3 rounded-xl border border-neutral-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-neutral-700 mb-2">Email Address *</label>
+                                <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-neutral-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors">
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-neutral-700 mb-2">Message *</label>
+                                <textarea id="message" name="message" rows="4" required class="w-full px-4 py-3 rounded-xl border border-neutral-300 focus:border-primary-500 focus:ring-2 focus:ring-primary-200 transition-colors resize-y"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary-600 hover:bg-primary-700 text-white font-semibold px-8 py-4 rounded-xl transition-all hover:shadow-lg hover:shadow-primary-600/25 hover:-translate-y-0.5 focus:ring-4 focus:ring-primary-200">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- ============================================ -->
+    <!-- FOOTER -->
+    <!-- ============================================ -->
+    <footer class="bg-neutral-900 text-white py-16" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-primary-600 rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                        </svg>
+                    </div>
+                    <span class="text-xl font-semibold">BrightPath Support</span>
+                </div>
+                
+                <p class="text-neutral-400 text-sm">
+                    © 2024 BrightPath Support Services. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Screen Reader Announcements -->
+    <div aria-live="polite" aria-atomic="true" class="sr-only" id="announcements"></div>
+    
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', function() {
+            const isExpanded = this.getAttribute('aria-expanded') === 'true';
+            this.setAttribute('aria-expanded', !isExpanded);
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    targetElement.setAttribute('tabindex', '-1');
+                    targetElement.focus();
+                    targetElement.removeAttribute('tabindex');
+                }
+            });
+        });
+        
+        // Form submission
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const announcement = document.getElementById('announcements');
+            announcement.textContent = 'Thank you! Your message has been sent.';
+            this.reset();
+            const submitButton = this.querySelector('button[type="submit"]');
+            const originalText = submitButton.textContent;
+            submitButton.textContent = 'Message Sent!';
+            setTimeout(() => { submitButton.textContent = originalText; }, 3000);
+        });
+    </script>
+    
+</body>
+</html>
